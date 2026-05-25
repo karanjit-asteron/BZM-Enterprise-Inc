@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- BZM Enterprise favicon -->
+  <!-- Rust background -->
+  <rect width="48" height="48" rx="6" fill="#b5532a"/>
+  <!-- BZM lettering, cream, bold condensed serif for legibility at small sizes -->
+  <text x="24" y="24"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="17"
+        font-weight="700"
+        letter-spacing="-0.5"
+        fill="#f4f1ec"
+        text-anchor="middle"
+        dominant-baseline="central">BZM</text>
+</svg>
